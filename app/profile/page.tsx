@@ -1,0 +1,1 @@
+export default function Profile(){return <main className="mx-auto min-h-[65vh] max-w-7xl px-5 py-16"><p className="text-xs tracking-[.3em] text-red-400">KAIRO ACCOUNT</p><h1 className="section-title mt-3 text-4xl">Your profile</h1><p className="mt-5 text-sm text-zinc-500">Authentication and user profiles can be connected with Supabase Auth.</p></main>}
